@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6c5ce7"/><stop offset="1" stop-color="#74b9ff"/></linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff7675"/><stop offset="1" stop-color="#e84393"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="418" cy="92" r="42" fill="#fff" opacity=".18"/>
+  <circle cx="82" cy="400" r="70" fill="#fff" opacity=".10"/>
+  <path d="M102 244 256 112l154 132v166H102V244Z" fill="#fff3c4" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+  <path d="m78 254 178-150 178 150-22 28-156-126-156 126-22-28Z" fill="url(#roof)" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M214 410V292h84v118" fill="#6c5ce7" stroke="#fff" stroke-width="12"/>
+  <g fill="#74b9ff" stroke="#fff" stroke-width="10"><rect x="138" y="270" width="52" height="52" rx="10"/><rect x="322" y="270" width="52" height="52" rx="10"/></g>
+  <path d="m256 42 12 28 30 4-22 21 6 30-26-15-26 15 6-30-22-21 30-4 12-28Z" fill="#fff3c4" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+</svg>
