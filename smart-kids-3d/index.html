@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6c5ce7">
+  <meta name="description" content="SMART KIDS 3D — 2-sinf o‘quvchilari uchun matematik va ingliz tili interaktiv ta'lim platformasi.">
+  <title>SMART KIDS 3D — Mening bilimlar olamim</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10M9 20v-6h6v6"/></symbol>
+    <symbol id="i-math" viewBox="0 0 24 24"><path d="M5 5h14M5 19h14M7 9l10 6M17 9 7 15"/></symbol>
+    <symbol id="i-english" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M8 8h8a5 5 0 0 1 4.8 6.4l-1.2 3.2a2.5 2.5 0 0 1-4.2.8L14 16h-4l-1.4 2.4a2.5 2.5 0 0 1-4.2-.8l-1.2-3.2A5 5 0 0 1 8 8Z"/><path d="M7 11v4M5 13h4M16 12h.01M18 14h.01"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 6H4v2a4 4 0 0 0 4 4M16 6h4v2a4 4 0 0 1-4 4M12 13v5M8 21h8M9 18h6"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 4h18l-2 6H5L3 4Z"/><path d="M9 20v-6h6v6"/></symbol>
+    <symbol id="i-parent" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 4v4M14 6h4"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 13.5v-3l-2-.7a7 7 0 0 0-.7-1.6l.9-1.9-2.1-2.1-1.9.9a7 7 0 0 0-1.6-.7l-.7-2h-3l-.7 2a7 7 0 0 0-1.6.7l-1.9-.9-2.1 2.1.9 1.9a7 7 0 0 0-.7 1.6l-2 .7v3l2 .7a7 7 0 0 0 .7 1.6l-.9 1.9 2.1 2.1 1.9-.9a7 7 0 0 0 1.6.7l.7 2h3l.7-2a7 7 0 0 0 1.6-.7l1.9.9 2.1-2.1-.9-1.9a7 7 0 0 0 .7-1.6l2-.7Z"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15 9a4 4 0 0 1 0 6M17.5 6.5a8 8 0 0 1 0 11"/></symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="m16 9 5 6M21 9l-5 6"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.7-1-1.8-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.8 3 2 3 .8 3 2-1.3 2-3 2c-1.2 0-2.3-.5-3-1.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a3 3 0 0 1 3-2h5v17H7a3 3 0 0 0-3 2V5ZM20 5a3 3 0 0 0-3-2h-5v17h5a3 3 0 0 1 3 2V5Z"/></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M10 4a2 2 0 0 1 4 0v2h4a2 2 0 0 1 2 2v4h-2a2 2 0 0 0 0 4h2v4a2 2 0 0 1-2 2h-4v-2a2 2 0 0 0-4 0v2H6a2 2 0 0 1-2-2v-4h2a2 2 0 0 0 0-4H4V8a2 2 0 0 1 2-2h4V4Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2ZM19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8L19 17Z"/></symbol>
+  </svg>
+
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <button class="brand" data-route="home" aria-label="Bosh sahifa">
+      <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 22 24 8l17 14" fill="#fff" opacity=".95"/><path d="M11 21v19h26V21" fill="#ffeaa7"/><path d="M20 40V27h8v13" fill="#6c5ce7"/><path d="M15 25h5v5h-5zM28 25h5v5h-5z" fill="#74b9ff"/><path d="m24 5 2.2 4.8L31 12l-4.8 2.2L24 19l-2.2-4.8L17 12l4.8-2.2L24 5Z" fill="#fff"/></svg></span>
+      <span class="brand-copy"><b>SMART KIDS 3D</b><small>Mening bilimlar olamim</small></span>
+    </button>
+    <div class="top-actions">
+      <div class="currency-pill coin-pill" title="Virtual tangalar — haqiqiy pul emas"><svg><use href="#i-coin"/></svg><span id="coin-count">0</span></div>
+      <div class="currency-pill star-pill" title="Yulduzlar"><svg><use href="#i-star"/></svg><span id="star-count">0</span></div>
+      <button class="icon-button" id="sound-button" data-action="toggle-sound" aria-label="Ovozni o'chirish"><svg><use href="#i-volume"/></svg></button>
+      <button class="icon-button" data-action="open-settings" aria-label="Sozlamalar"><svg><use href="#i-settings"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="screen active" id="screen-home">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <span class="eyebrow"><svg><use href="#i-spark"/></svg> 2-sinf • interaktiv maktab</span>
+          <h1>Salom, <span>kichik olim!</span></h1>
+          <p>Bugun Sehrli bilimlar olamiga sayohat qilamiz. Har bir to‘g‘ri javob — yangi kashfiyot!</p>
+          <div class="hero-actions"><button class="button primary" data-action="start-daily"><svg><use href="#i-play"/></svg> Bugungi mashg‘ulot</button><button class="button glass" data-route="games">O‘yinlar olami</button></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 420 300" class="school-illustration">
+            <defs><linearGradient id="skyG" x1="0" x2="1"><stop stop-color="#a29bfe"/><stop offset="1" stop-color="#74b9ff"/></linearGradient><linearGradient id="roofG" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff7675"/><stop offset="1" stop-color="#e84393"/></linearGradient><linearGradient id="wallG" x1="0" x2="1"><stop stop-color="#fff9c4"/><stop offset="1" stop-color="#ffeaa7"/></linearGradient></defs>
+            <ellipse cx="220" cy="270" rx="180" ry="22" fill="#4834d4" opacity=".18"/>
+            <circle cx="335" cy="55" r="28" fill="#fff" opacity=".8"/><circle cx="70" cy="70" r="18" fill="#fff" opacity=".55"/>
+            <path d="M70 250V125l120-70 120 70v125" fill="url(#wallG)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+            <path d="m52 132 138-88 138 88-18 22-120-72-120 72-18-22Z" fill="url(#roofG)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M175 250v-70h90v70" fill="#6c5ce7" stroke="#fff" stroke-width="5"/><circle cx="250" cy="215" r="5" fill="#ffeaa7"/>
+            <g fill="#74b9ff" stroke="#fff" stroke-width="4"><rect x="95" y="145" width="42" height="42" rx="8"/><rect x="270" y="145" width="42" height="42" rx="8"/><rect x="95" y="205" width="42" height="30" rx="8"/><rect x="270" y="205" width="42" height="30" rx="8"/></g>
+            <g stroke="#fff" stroke-width="3"><path d="M116 145v42M95 166h42M291 145v42M270 166h42"/></g>
+            <path d="M190 80V45h60v35" fill="#fd79a8" stroke="#fff" stroke-width="5"/><path d="M185 45h70l-35-28-35 28Z" fill="#fdcb6e" stroke="#fff" stroke-width="5"/>
+            <g class="float-slow"><circle cx="55" cy="190" r="25" fill="#55efc4" stroke="#fff" stroke-width="4"/><circle cx="48" cy="185" r="4" fill="#2d3436"/><circle cx="63" cy="185" r="4" fill="#2d3436"/><path d="M46 198q10 8 20 0" fill="none" stroke="#2d3436" stroke-width="3" stroke-linecap="round"/><path d="M35 170 25 155M75 170l10-15" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+            <g class="float-right"><circle cx="355" cy="175" r="29" fill="#fdcb6e" stroke="#fff" stroke-width="4"/><circle cx="346" cy="169" r="4" fill="#2d3436"/><circle cx="364" cy="169" r="4" fill="#2d3436"/><path d="M345 184q11 9 22 0" fill="none" stroke="#2d3436" stroke-width="3" stroke-linecap="round"/><path d="m337 150-8-14M372 150l8-14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+            <g fill="#fff" opacity=".9"><path d="m42 105 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z"/><path d="m370 95 2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z"/></g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card"><span class="stat-icon purple"><svg><use href="#i-spark"/></svg></span><div><b id="home-level">1</b><small>Bilim darajasi</small></div></div>
+        <div class="stat-card"><span class="stat-icon orange"><svg><use href="#i-clock"/></svg></span><div><b id="home-streak">0 kun</b><small>Davomli mashq</small></div></div>
+        <div class="stat-card"><span class="stat-icon green"><svg><use href="#i-trophy"/></svg></span><div><b id="home-xp">0</b><small>Tajriba balli</small></div></div>
+      </div>
+
+      <section class="section-block">
+        <div class="section-heading"><div><span class="section-kicker">Kunlik reja</span><h2>Bugungi mashg‘ulot</h2></div><span class="soft-badge" id="daily-progress-label">0 / 3</span></div>
+        <div class="daily-card"><div class="daily-icon"><svg><use href="#i-book"/></svg></div><div class="daily-copy"><b id="daily-title">Birinchi qadamni tashla!</b><p id="daily-description">Bir dars yoki o‘yinni tugat — kunlik bonusni ol.</p><div class="progress-track"><i id="daily-progress"></i></div></div><button class="round-play" data-action="start-daily" aria-label="Mashg‘ulotni boshlash"><svg><use href="#i-play"/></svg></button></div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading"><div><span class="section-kicker">Bo‘limlar</span><h2>Bilim bo‘limlari</h2></div></div>
+        <div class="subject-grid">
+          <button class="subject-card math-card" data-route="math"><div class="subject-art math-art" aria-hidden="true"><svg viewBox="0 0 160 120"><rect x="25" y="18" width="110" height="84" rx="20" fill="#fff" opacity=".25"/><circle cx="57" cy="52" r="17" fill="#fdcb6e"/><circle cx="103" cy="52" r="17" fill="#55efc4"/><path d="M48 88h64M60 78v20M100 78v20" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M80 30v44M58 52h44" stroke="#6c5ce7" stroke-width="7" stroke-linecap="round" opacity=".65"/></svg></div><div class="subject-copy"><span class="subject-tag">15 mavzu • 9 o‘yin</span><h3>Matematika</h3><p>Sonlar, amallar, geometriya va mantiq</p><div class="progress-track light"><i id="math-progress"></i></div><span class="subject-link">Darsni boshlash <svg><use href="#i-arrow"/></svg></span></div></button>
+          <button class="subject-card english-card" data-route="english"><div class="subject-art english-art" aria-hidden="true"><svg viewBox="0 0 160 120"><circle cx="80" cy="58" r="45" fill="#fff" opacity=".22"/><path d="M35 58h90M80 13c18 18 18 72 0 90M80 13c-18 18-18 72 0 90" fill="none" stroke="#fff" stroke-width="5"/><path d="m48 28 64 64M112 28l-64 64" stroke="#ffeaa7" stroke-width="6" stroke-linecap="round" opacity=".8"/><circle cx="80" cy="58" r="45" fill="none" stroke="#fff" stroke-width="5"/></svg></div><div class="subject-copy"><span class="subject-tag">23 mavzu • 9 o‘yin</span><h3>English</h3><p>So‘zlar, tinglash, talaffuz va gaplar</p><div class="progress-track light"><i id="english-progress"></i></div><span class="subject-link">Darsni boshlash <svg><use href="#i-arrow"/></svg></span></div></button>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading"><div><span class="section-kicker">Kashfiyotlaringiz</span><h2>Tezkor bo‘limlar</h2></div></div>
+        <div class="quick-grid">
+          <button class="quick-card" data-route="games"><span class="quick-icon pink"><svg><use href="#i-game"/></svg></span><b>O‘yinlar olami</b><small>18 ta ta’limiy o‘yin</small></button>
+          <button class="quick-card" data-route="achievements"><span class="quick-icon orange"><svg><use href="#i-trophy"/></svg></span><b>Mening yutuqlarim</b><small id="badge-summary">0 ta medal</small></button>
+          <button class="quick-card" data-route="store"><span class="quick-icon green"><svg><use href="#i-store"/></svg></span><b>Mukofotlar do‘koni</b><small>Virtual tangalar bilan</small></button>
+          <button class="quick-card" data-route="parent"><span class="quick-icon blue"><svg><use href="#i-parent"/></svg></span><b>Ota-onalar nazorati</b><small>PIN-kod bilan himoyalangan</small></button>
+        </div>
+      </section>
+
+      <div class="mascot-tip"><div class="mascot-avatar" aria-hidden="true"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="35" fill="#a29bfe"/><circle cx="40" cy="42" r="25" fill="#fff"/><circle cx="31" cy="38" r="4" fill="#2d3436"/><circle cx="49" cy="38" r="4" fill="#2d3436"/><path d="M31 51q9 8 18 0" fill="none" stroke="#2d3436" stroke-width="3" stroke-linecap="round"/><path d="M25 20 18 10M55 20l7-10" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="18" cy="9" r="5" fill="#fdcb6e"/><circle cx="62" cy="9" r="5" fill="#fdcb6e"/></svg></div><div><b>Ustoz Bulbul maslahati</b><p id="home-tip">Xato qilish ham o‘rganishning muhim qismi! Har bir urinish seni kuchliroq qiladi.</p></div></div>
+    </section>
+
+    <section class="screen" id="screen-math"><div class="screen-heading"><button class="icon-button" data-route="home" aria-label="Orqaga"><svg><use href="#i-back"/></svg></button><div><span class="section-kicker">Matematik olam</span><h1>Matematika mavzulari</h1><p>Har bir mavzuda nazariya, misollar va interaktiv topshiriqlar.</p></div><span class="heading-illustration math-heading">∑</span></div><div class="topic-grid" id="math-topics"></div></section>
+    <section class="screen" id="screen-english"><div class="screen-heading"><button class="icon-button" data-route="home" aria-label="Orqaga"><svg><use href="#i-back"/></svg></button><div><span class="section-kicker">English world</span><h1>Ingliz tili mavzulari</h1><p>Rasm, audio va o‘yinlar orqali so‘zlarni osongina o‘rgan.</p></div><span class="heading-illustration english-heading">Aa</span></div><div class="topic-grid" id="english-topics"></div></section>
+    <section class="screen" id="screen-games"><div class="screen-heading"><button class="icon-button" data-route="home" aria-label="Orqaga"><svg><use href="#i-back"/></svg></button><div><span class="section-kicker">Oynab o‘rgan</span><h1>O'yinlar olami</h1><p>Har bir o'yin yangi bilim va virtual tanga keltiradi.</p></div><span class="heading-illustration games-heading"><svg><use href="#i-game"/></svg></span></div><div class="filter-tabs" id="game-filters"><button class="active" data-game-filter="all">Barchasi</button><button data-game-filter="math">Matematika</button><button data-game-filter="english">Ingliz tili</button></div><div class="games-grid" id="games-list"></div></section>
+    <section class="screen" id="screen-achievements"><div class="screen-heading"><button class="icon-button" data-route="home" aria-label="Orqaga"><svg><use href="#i-back"/></svg></button><div><span class="section-kicker">Mehnating natija</span><h1>Mening yutuqlarim</h1><p>Yulduzlar, medallar va yangi darajalar.</p></div><span class="heading-illustration trophy-heading"><svg><use href="#i-trophy"/></svg></span></div><div id="achievements-content"></div></section>
+    <section class="screen" id="screen-store"><div class="screen-heading"><button class="icon-button" data-route="home" aria-label="Orqaga"><svg><use href="#i-back"/></svg></button><div><span class="section-kicker">Faqat o'yin tangalari</span><h1>Mukofotlar do'koni</h1><p>Tangalar haqiqiy pul emas — faqat rag'batlantirish uchun.</p></div><span class="balance-badge"><svg><use href="#i-coin"/></svg><b id="store-balance">0</b></span></div><div class="store-note"><svg><use href="#i-lock"/></svg> Bu do'konda haqiqiy xarid yoki pul tikitish yo'q.</div><div class="store-grid" id="store-grid"></div></section>
+    <section class="screen" id="screen-parent"><div class="screen-heading"><button class="icon-button" data-route="home" aria-label="Orqaga"><svg><use href="#i-back"/></svg></button><div><span class="section-kicker">Faqat ota-ona uchun</span><h1>Ota-onalar paneli</h1><p>Natijalar, mashq vaqti va kunlik limit.</p></div><span class="heading-illustration parent-heading"><svg><use href="#i-lock"/></svg></span></div><div id="parent-content"></div></section>
+    <section class="screen" id="screen-lesson"><div id="lesson-content"></div></section>
+    <section class="screen" id="screen-game"><div id="game-content"></div></section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Asosiy navigatsiya">
+    <button class="active" data-route="home"><svg><use href="#i-home"/></svg><span>Bosh</span></button>
+    <button data-route="math"><svg><use href="#i-math"/></svg><span>Matematika</span></button>
+    <button data-route="games"><svg><use href="#i-game"/></svg><span>O‘yinlar</span></button>
+    <button data-route="english"><svg><use href="#i-english"/></svg><span>English</span></button>
+    <button data-route="achievements"><svg><use href="#i-trophy"/></svg><span>Yutuqlar</span></button>
+  </nav>
+  <div id="modal-root"></div><div id="toast" class="toast" role="status" aria-live="polite"></div><div id="confetti" class="confetti" aria-hidden="true"></div>
+  <script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
